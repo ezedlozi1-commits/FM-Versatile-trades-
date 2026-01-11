@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All-Round Services App</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f7f7f7; }
+    header { background: #2c7be5; color: white; padding: 20px; text-align: center; }
+    nav { display: flex; justify-content: space-around; background: #ffffff; padding: 10px; }
+    nav a { text-decoration: none; color: #2c7be5; font-weight: bold; }
+    section { padding: 20px; margin: 10px; background: white; border-radius: 8px; }
+    button { background: #2c7be5; color: white; border: none; padding: 10px 15px; border-radius: 5px; cursor: pointer; }
+    footer { text-align: center; padding: 15px; font-size: 14px; color: #555; }
+  </style>
+</head>
+<body><header>
+  <h1>All-Round Cleaning & Massage Services</h1>
+  <p>Professional • Reliable • Affordable</p>
+</header><nav>
+  <a href="#services">Services</a>
+  <a href="#prices">Prices</a>
+  <a href="#booking">Book</a>
+  <a href="#contact">Contact</a>
+</nav><section id="services">
+  <h2>Our Services</h2>
+  <ul>
+    <li>Domestic & Deep Cleaning</li>
+    <li>End of Tenancy Cleaning</li>
+    <li>Office & Airbnb Cleaning</li>
+    <li>Mobile Massage Therapy</li>
+  </ul>
+</section><section id="prices">
+  <h2>Prices</h2>
+  <p>Cleaning from <strong>£15/hour</strong></p>
+  <p>Massage from <strong>£50/hour</strong></p>
+</section><section id="booking">
+  <h2>Book a Service</h2>
+  <p>Click below to book via WhatsApp</p>
+  <button onclick="window.location.href='https://wa.me/447000000000'">Book Now</button>
+</section><section id="contact">
+  <h2>Contact Us</h2>
+  <p>Email: yourbusiness@email
